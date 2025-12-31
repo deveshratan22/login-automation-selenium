@@ -1,0 +1,5 @@
+pages\MenuPage.class
+pages\ProductsPage.class
+utils\ScreenshotUtil.class
+pages\LoginPage.class
+utils\ExtentManager.class
